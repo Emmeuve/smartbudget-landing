@@ -1,0 +1,43 @@
+// ==========================================
+// FOOTER
+// Metodología BEM:
+//   Bloque:      .footer
+//   Elementos:   .footer__text, .footer__link, .footer__heading, .footer__input
+// ==========================================
+@import '../abstracts/variables';
+
+.footer {
+  background-color: $color-footer-bg;
+  color: #fff;
+
+  // Elemento: párrafos dentro del footer (ej. tagline de marca)
+  &__text {
+    color: #b5b4a9;
+  }
+
+  // Elemento: links de las columnas (Producto, Empresa, Recursos, etc.)
+  &__link {
+    color: #b5b4a9;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-orange;
+    }
+  }
+
+  // Elemento: títulos de columna (h3, h5, h6)
+  &__heading {
+    color: #fff;
+  }
+
+  // Elemento: input del formulario de newsletter
+  &__input {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #fff;
+
+    &::placeholder {
+      color: #9d9c92;
+    }
+  }
+}

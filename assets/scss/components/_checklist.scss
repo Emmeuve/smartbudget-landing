@@ -1,0 +1,98 @@
+// ==========================================
+// CHECKLIST
+// Metodología BEM:
+//   Bloque:        .checklist
+//   Elemento:      .checklist__item
+//   Modificadores: .checklist--simple, .checklist--cta
+//
+//   Bloque aparte: .trust-list (badges "Easily Access...")
+//   Elemento:      .trust-list__item
+// ==========================================
+@import '../abstracts/variables';
+
+// Bloque: trust-list (badges de confianza del hero)
+.trust-list {
+  padding-left: 0;
+  margin-top: 20px;
+  list-style: none;
+
+  &__item {
+    display: inline-flex;
+    align-items: center;
+    font-size: 13px;
+    color: $color-gray-text;
+    margin-right: 18px;
+    margin-bottom: 8px;
+
+    &::before {
+      content: "✓";
+      width: 16px;
+      height: 16px;
+      background-color: $color-lime;
+      color: $color-ink;
+      border-radius: 50%;
+      font-size: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 6px;
+    }
+  }
+}
+
+// Bloque: checklist (usado en "Administra tu dinero", "Conoce el estado real" y el CTA final)
+.checklist {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 16px;
+
+  &__item {
+    padding-left: 26px;
+    position: relative;
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+
+  // Modificador: usado en secciones informativas, check lima
+  &--simple {
+    .checklist__item {
+      font-weight: 500;
+      color: $color-ink;
+
+      &::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 18px;
+        height: 18px;
+        background-color: $color-lime;
+        color: $color-ink;
+        border-radius: 50%;
+        font-size: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+  }
+
+  // Modificador: usado en el CTA final, check verde
+  &--cta {
+    .checklist__item::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 18px;
+      height: 18px;
+      background-color: #2ecc71;
+      color: #fff;
+      border-radius: 50%;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}

@@ -1,0 +1,44 @@
+// ==========================================
+// HEADER / NAV
+// Metodología BEM:
+//   Bloque:      .logo, .nav
+//   Elementos:   .logo__accent, .nav__list, .nav__item, .nav__link, .nav__signin
+// ==========================================
+@import '../abstracts/variables';
+
+// Bloque: logo
+.logo {
+  font-weight: 700;
+  font-size: 19px;
+
+  // Elemento: la parte "Budget" resaltada en naranja
+  &__accent {
+    color: $color-orange;
+  }
+}
+
+// Bloque: nav
+.nav {
+  // Elemento: contenedor de la lista de links
+  &__list {
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+  }
+
+  // Elemento: cada link del menú
+  &__link {
+    font-weight: 400;
+    font-size: 14px;
+    color: $color-ink;
+    text-decoration: none;
+  }
+
+  // Elemento: link de "Sign in"
+  &__signin {
+    font-weight: 600;
+    font-size: 14.5px;
+    color: $color-ink;
+    text-decoration: none;
+  }
+}

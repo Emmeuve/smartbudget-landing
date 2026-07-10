@@ -1,0 +1,20 @@
+// ==========================================
+// BOTONES
+// Metodología BEM:
+//   Modificador de la clase .btn de Bootstrap: .btn--orange
+// ==========================================
+@import '../abstracts/variables';
+
+.btn {
+  // Modificador: variante naranja de marca (usada en CTAs principales)
+  &--orange {
+    background-color: $color-orange;
+    color: #fff;
+
+    &:hover {
+      background-color: $color-orange;
+      color: #fff;
+      opacity: 0.85;
+    }
+  }
+}

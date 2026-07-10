@@ -1,0 +1,30 @@
+@import '../abstracts/variables';
+
+h1 {
+  font-family: $font-main;
+  font-weight: 700;
+  font-size: 60px;
+}
+
+h2 {
+  font-family: $font-main;
+  font-weight: 500;
+  font-size: 52px;
+}
+
+h3 {
+  font-family: $font-main;
+  font-weight: 600;
+}
+
+p {
+  font-family: $font-main;
+  font-weight: 400;
+  font-size: 14px;
+  color: $color-gray-text;
+}
+
+@media (max-width: 991px) {
+  h1 { font-size: 36px; }
+  h2 { font-size: 30px; }
+}

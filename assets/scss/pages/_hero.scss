@@ -1,0 +1,62 @@
+// ==========================================
+// HERO Y TARJETAS FINANCIERAS
+// Metodología BEM:
+//   Bloque:      .hero
+//   Elementos:   .hero__visual, .hero__floating-card
+//
+//   Bloque:      .finance-card
+//   Elemento:    .finance-card__balance
+//
+//   Bloque:      .chart
+// ==========================================
+@import '../abstracts/variables';
+
+.hero {
+  // Elemento: contenedor de la imagen principal
+  &__visual {
+    position: relative;
+
+    img {
+      border-radius: 20px;
+      width: 100%;
+    }
+  }
+
+  // Elemento: tarjeta lima flotante sobre la imagen
+  &__floating-card {
+    position: absolute;
+    bottom: 30px;
+    left: -20px;
+    width: 110px;
+    background-color: $color-lime;
+    border-radius: 16px;
+    padding: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  }
+}
+
+// Bloque: tarjeta de saldo/finanzas (sección "Conoce el estado real")
+.finance-card {
+  background-color: $color-lime;
+  border-radius: 20px;
+  padding: 20px;
+  color: $color-ink;
+
+  small {
+    opacity: 0.7;
+  }
+
+  // Elemento: monto destacado
+  &__balance {
+    font-size: 20px;
+    font-weight: 700;
+  }
+}
+
+// Bloque: contenedor del gráfico de gastos
+.chart {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
