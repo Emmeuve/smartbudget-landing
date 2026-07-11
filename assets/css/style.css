@@ -67,29 +67,53 @@ p {
   background-color: #15140f;
   color: #fff;
 }
+.footer__heading {
+  color: #fff;
+}
+.footer h3.footer__heading {
+  font-size: 24px;
+  font-weight: 600;
+}
+.footer h6.footer__heading {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.footer h5.footer__heading {
+  font-size: 16px;
+  font-weight: 700;
+}
 .footer__text {
   color: #b5b4a9;
+  font-size: 13px;
 }
 .footer__link {
   color: #b5b4a9;
   text-decoration: none;
+  font-size: 13px;
 }
 .footer__link:hover {
   color: #F4762A;
 }
-.footer__heading {
-  color: #fff;
-}
 .footer__input {
-  background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  color: #fff;
+  background-color: #ffffff;
+  border: none;
+  color: #15140f;
 }
 .footer__input::-moz-placeholder {
-  color: #9d9c92;
+  color: #999;
 }
 .footer__input::placeholder {
-  color: #9d9c92;
+  color: #999;
+}
+
+.footer__copyright {
+  text-align: center;
+  font-size: 12px;
+  color: #7d7c72;
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
 
 .btn--orange {
@@ -240,6 +264,10 @@ p {
 
 .testimonial {
   background-color: #EFEDE3;
+}
+.testimonial__hand {
+  max-width: 380px;
+  width: 100%;
 }
 .testimonial__avatar {
   width: 32px;

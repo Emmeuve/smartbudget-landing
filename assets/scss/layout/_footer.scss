@@ -4,40 +4,67 @@
 //   Bloque:      .footer
 //   Elementos:   .footer__text, .footer__link, .footer__heading, .footer__input
 // ==========================================
-@import '../abstracts/variables';
+@import "../abstracts/variables";
 
 .footer {
   background-color: $color-footer-bg;
   color: #fff;
 
-  // Elemento: párrafos dentro del footer (ej. tagline de marca)
-  &__text {
-    color: #b5b4a9;
+  &__heading {
+    color: #fff;
   }
 
-  // Elemento: links de las columnas (Producto, Empresa, Recursos, etc.)
+  // Título grande del newsletter
+  h3.footer__heading {
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  // Títulos de columnas (Producto, Empresa, Recursos, Redes sociales)
+  h6.footer__heading {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  // Nombre "SmartBudget" en la columna de marca
+  h5.footer__heading {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  &__text {
+    color: #b5b4a9;
+    font-size: 13px;
+  }
+
   &__link {
     color: #b5b4a9;
     text-decoration: none;
+    font-size: 13px;
 
     &:hover {
       color: $color-orange;
     }
   }
 
-  // Elemento: títulos de columna (h3, h5, h6)
-  &__heading {
-    color: #fff;
-  }
-
-  // Elemento: input del formulario de newsletter
   &__input {
-    background-color: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    color: #fff;
+    background-color: #ffffff;
+    border: none;
+    color: $color-ink;
 
     &::placeholder {
-      color: #9d9c92;
+      color: #999;
     }
   }
+}
+
+// Línea de copyright al final
+.footer__copyright {
+  text-align: center;
+  font-size: 12px;
+  color: #7d7c72;
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
